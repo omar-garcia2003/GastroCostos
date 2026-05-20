@@ -1,0 +1,26 @@
+[
+    {
+        "nombre_receta": "Combo San Pedro",
+        "costo_total": 3400.0,
+        "porciones": 50,
+        "costo_por_porcion": 68.0,
+        "precio_venta_sugerido": 113.33,
+        "desglose": [
+            {
+                "ingrediente": "chorizo",
+                "cantidad": 1,
+                "costo": 2500
+            },
+            {
+                "ingrediente": "arepa",
+                "cantidad": 1,
+                "costo": 500
+            },
+            {
+                "ingrediente": "carbon",
+                "cantidad": 0.1,
+                "costo": 400.0
+            }
+        ]
+    }
+]
